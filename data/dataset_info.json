@@ -1,0 +1,40 @@
+{
+  "demo_sft_train": {
+    "file_name": "sft/train.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "demo_sft_eval": {
+    "file_name": "sft/eval.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "demo_pref_train": {
+    "file_name": "preference/train.json",
+    "formatting": "alpaca",
+    "ranking": true,
+    "columns": {
+      "prompt": "prompt",
+      "chosen": "chosen",
+      "rejected": "rejected"
+    }
+  },
+  "demo_pref_eval": {
+    "file_name": "preference/eval.json",
+    "formatting": "alpaca",
+    "ranking": true,
+    "columns": {
+      "prompt": "prompt",
+      "chosen": "chosen",
+      "rejected": "rejected"
+    }
+  }
+}

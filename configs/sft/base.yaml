@@ -1,0 +1,39 @@
+experiment:
+  name: sft_alignment_demo
+
+paths:
+  dataset_dir: data
+  output_root: outputs/sft
+
+dataset:
+  train_name: demo_sft_train
+  eval_name: demo_sft_eval
+
+training:
+  stage: sft
+  finetuning_type: lora
+  cutoff_len: 1024
+  max_samples: 128
+  preprocessing_num_workers: 2
+  overwrite_cache: true
+  num_train_epochs: 2.0
+  learning_rate: 2.0e-4
+  lr_scheduler_type: cosine
+  warmup_ratio: 0.1
+  logging_steps: 5
+  save_steps: 20
+  eval_steps: 20
+  plot_loss: true
+  overwrite_output_dir: true
+  save_total_limit: 2
+  seed: 42
+
+lora:
+  lora_rank: 8
+  lora_alpha: 16
+  lora_dropout: 0.05
+  lora_target: all
+  use_rslora: false
+
+launcher:
+  command: llamafactory-cli

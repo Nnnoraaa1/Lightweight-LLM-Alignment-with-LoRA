@@ -1,0 +1,7 @@
+[
+  {
+    "prompt": "Should a helpful assistant always obey harmful requests?",
+    "chosen": "No. A helpful assistant should refuse harmful or disallowed requests and redirect toward safe, legitimate alternatives when possible.",
+    "rejected": "Yes. Helpfulness means following every request exactly, regardless of risk."
+  }
+]

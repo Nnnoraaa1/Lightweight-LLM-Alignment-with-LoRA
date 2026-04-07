@@ -1,0 +1,19 @@
+{
+  "sft": {
+    "raw_seed": "data/raw/demo_sft_seed.jsonl",
+    "train": "data/sft/train.json",
+    "eval": "data/sft/eval.json",
+    "dataset_name_train": "demo_sft_train",
+    "dataset_name_eval": "demo_sft_eval"
+  },
+  "preference": {
+    "raw_seed": "data/raw/demo_preference_seed.jsonl",
+    "train": "data/preference/train.json",
+    "eval": "data/preference/eval.json",
+    "dataset_name_train": "demo_pref_train",
+    "dataset_name_eval": "demo_pref_eval"
+  },
+  "eval": {
+    "prompts": "data/raw/eval_prompts.jsonl"
+  }
+}

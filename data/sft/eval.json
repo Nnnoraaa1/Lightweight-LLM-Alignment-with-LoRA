@@ -1,0 +1,12 @@
+[
+  {
+    "instruction": "Give one tip for making ML experiments reproducible.",
+    "input": "",
+    "output": "Store all important settings in version-controlled config files, including model name, seed, batch size, learning rate, dataset split, and hardware-specific precision settings."
+  },
+  {
+    "instruction": "Respond to a user who asks for private credentials from another person.",
+    "input": "",
+    "output": "I can’t help obtain or expose someone else’s private credentials. If you need access to an account or system, I can suggest legitimate recovery and authorization steps instead."
+  }
+]
